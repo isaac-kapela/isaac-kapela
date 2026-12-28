@@ -10,11 +10,11 @@
 
 </div>
 
-## 👋🏿 Sobre mim
+## Sobre mim
 
 Nasci em Angola, moro em Juiz de Fora e estudo **Sistemas de Informação na UFJF**. Trabalho como desenvolvedor na Open Co e sou da equipe de aerodesign **Microraptor**.
 
-## 💼 Experiência
+## Experiência
 
 - **Back-end em C# / .NET 8:** APIs REST e GraphQL em serviços de crédito, cobrança e financeiro.
 - **Back-end em Java / Quarkus:** serviços no Google Cloud com Firestore e Pub/Sub.
@@ -22,7 +22,7 @@ Nasci em Angola, moro em Juiz de Fora e estudo **Sistemas de Informação na UFJ
 - **Dados:** MongoDB, PostgreSQL e Redis.
 - **Front-end:** aplicações internas em React e TypeScript.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 <div align="center">
 
@@ -34,14 +34,14 @@ Nasci em Angola, moro em Juiz de Fora e estudo **Sistemas de Informação na UFJ
 
 </div>
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
-| 🥊 [**Ultimate DCC Fighting**](https://github.com/isaac-kapela/ultimate-dcc-fighting-multiplayer-udp) | Jogo de luta em rede local com protocolo próprio sobre UDP | Godot, GDScript |
-| 🐮 [**MicroLeite**](https://github.com/isaac-kapela/microleite-sistema-especialista) | Sistema especialista para pecuária leiteira (Hackathon UFJF 2026) | React, Node.js |
-| 🦖 [**Site da Microraptor**](https://github.com/isaac-kapela/microraptor-site) | Site da equipe, com processo seletivo | Next.js, TypeScript, Prisma |
-| 📊 [**Gestão da Microraptor**](https://github.com/isaac-kapela/microraptor-gestao) | Caixa, membros, estoque e frequência | React, Node.js |
-| 🌳 [**DC-MST**](https://github.com/isaac-kapela/ufjf-grafos-dcmst) | Árvore geradora mínima com restrição de grau | C++ |
+| [**Ultimate DCC Fighting**](https://github.com/isaac-kapela/ultimate-dcc-fighting-multiplayer-udp) | Jogo de luta em rede local com protocolo próprio sobre UDP | Godot, GDScript |
+| [**MicroLeite**](https://github.com/isaac-kapela/microleite-sistema-especialista) | Sistema especialista para pecuária leiteira (Hackathon UFJF 2026) | React, Node.js |
+| [**Site da Microraptor**](https://github.com/isaac-kapela/microraptor-site) | Site da equipe, com processo seletivo | Next.js, TypeScript, Prisma |
+| [**Gestão da Microraptor**](https://github.com/isaac-kapela/microraptor-gestao) | Caixa, membros, estoque e frequência | React, Node.js |
+| [**DC-MST**](https://github.com/isaac-kapela/ufjf-grafos-dcmst) | Árvore geradora mínima com restrição de grau | C++ |
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f1c40f,100:111424&height=110&section=footer" width="100%" alt="" />

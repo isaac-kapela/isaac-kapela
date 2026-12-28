@@ -53,9 +53,6 @@ Sou de Angola, moro em Juiz de Fora e trabalho como desenvolvedor na Open Co. Go
   <a href="https://microraptor-site.vercel.app"><img src="assets/thumbs/site.jpg" width="32%" alt="Site da Microraptor" /></a>
   <a href="https://github.com/isaac-kapela/portfolio"><img src="assets/thumbs/portfolio.jpg" width="32%" alt="Meu portfólio" /></a>
   <a href="https://github.com/isaac-kapela/ultimate-dcc-fighting-multiplayer-udp"><img src="assets/thumbs/jogo.jpg" width="32%" alt="Ultimate DCC Fighting" /></a>
-  <a href="https://github.com/isaac-kapela/clinica-odontologica"><img src="assets/thumbs/clinica.jpg" width="32%" alt="Site de clínica odontológica" /></a>
-  <a href="https://github.com/isaac-kapela/site-salao-de-beleza"><img src="assets/thumbs/salao.jpg" width="32%" alt="Site de salão de beleza" /></a>
-  <a href="https://github.com/isaac-kapela/curso-vai-na-web"><img src="assets/thumbs/lanches.jpg" width="32%" alt="Landing de hamburgueria" /></a>
 </p>
 
 ## Estatísticas do GitHub

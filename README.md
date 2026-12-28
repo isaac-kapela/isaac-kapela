@@ -12,7 +12,7 @@
 
 Sou de Angola, moro em Juiz de Fora e trabalho como desenvolvedor na Open Co. Gosto de transformar problemas reais em sistemas.
 
-## 📘 Meus principais projetos
+## Meus principais projetos
 
 <p align="center">
   <a href="https://github.com/isaac-kapela/microraptor-gestao"><img src="assets/cards/gestao.svg" width="32%" alt="Gestão da Microraptor" /></a>
@@ -27,7 +27,7 @@ Sou de Angola, moro em Juiz de Fora e trabalho como desenvolvedor na Open Co. Go
   <a href="https://github.com/isaac-kapela?tab=repositories"><img src="https://img.shields.io/badge/Todos_os_reposit%C3%B3rios-2f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Todos os repositórios" /></a>
 </p>
 
-## 🤝 Onde me encontrar
+## Onde me encontrar
 
 <p align="center">
   <a href="https://www.linkedin.com/in/isaac-kapela-a75141250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -35,19 +35,19 @@ Sou de Angola, moro em Juiz de Fora e trabalho como desenvolvedor na Open Co. Go
   <a href="https://www.instagram.com/isaacdjk/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cs,dotnet,java,ts,js,py,cpp,react,nextjs,nodejs,postgres,mongodb,aws,docker,git,linux&perline=8" alt="C#, .NET, Java, TypeScript, JavaScript, Python, C++, React, Next.js, Node.js, PostgreSQL, MongoDB, AWS, Docker, Git, Linux" />
 </p>
 
-## ⚡ Sequência de contribuições
+## Sequência de contribuições
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=isaac-kapela&theme=radical&locale=pt_BR" alt="Sequência de contribuições" />
 </p>
 
-## 📺 Projetos em imagens
+## Projetos em imagens
 
 <p align="center">
   <a href="https://microraptor-site.vercel.app"><img src="assets/thumbs/site.jpg" width="32%" alt="Site da Microraptor" /></a>
@@ -58,7 +58,7 @@ Sou de Angola, moro em Juiz de Fora e trabalho como desenvolvedor na Open Co. Go
   <a href="https://github.com/isaac-kapela/curso-vai-na-web"><img src="assets/thumbs/lanches.jpg" width="32%" alt="Landing de hamburgueria" /></a>
 </p>
 
-## 📊 Estatísticas do GitHub
+## Estatísticas do GitHub
 
 <details>
 <summary><b>Resumo do perfil</b></summary>

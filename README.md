@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111424,100:f1c40f&height=210&section=header&text=Isaac%20Kapela&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack%20%40%20Open%20Co&descAlignY=58&descSize=20" width="100%" alt="Isaac Kapela, desenvolvedor full stack na Open Co" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111424,100:f1c40f&height=210&section=header&text=Isaac%20Kapela&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=20" width="100%" alt="Isaac Kapela, desenvolvedor full stack" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F1C40F&center=true&vCenter=true&width=700&lines=C%23+%2F+.NET+%7C+Java+%2F+Quarkus;TypeScript+%2B+React+%2B+Next.js;Microsservi%C3%A7os+na+AWS+e+no+Google+Cloud" alt="C#/.NET, Java/Quarkus, TypeScript, React, AWS e Google Cloud" />
 
@@ -12,9 +12,9 @@
 
 ## 👋🏿 Sobre mim
 
-Nasci em Angola, moro em Juiz de Fora e estudo **Sistemas de Informação na UFJF**. Trabalho como desenvolvedor na **Open Co**, uma fintech de crédito, e sou da equipe de aerodesign **Microraptor**.
+Nasci em Angola, moro em Juiz de Fora e estudo **Sistemas de Informação na UFJF**. Trabalho como desenvolvedor na Open Co e sou da equipe de aerodesign **Microraptor**.
 
-## 💼 Experiência na Open Co
+## 💼 Experiência
 
 - **Back-end em C# / .NET 8:** APIs REST e GraphQL em serviços de crédito, cobrança e financeiro.
 - **Back-end em Java / Quarkus:** serviços no Google Cloud com Firestore e Pub/Sub.

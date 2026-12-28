@@ -1,47 +1,57 @@
-<div align="center">
+<h3 align="center">Olá, eu sou o Isaac Kapela</h3>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111424,100:f1c40f&height=210&section=header&text=Isaac%20Kapela&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=20" width="100%" alt="Isaac Kapela, desenvolvedor full stack" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack;C%23%2F.NET%2C+Java+e+React;Sistemas+de+Informa%C3%A7%C3%A3o+na+UFJF" alt="Desenvolvedor Full Stack: C#/.NET, Java e React. Sistemas de Informação na UFJF" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F1C40F&center=true&vCenter=true&width=700&lines=C%23+%2F+.NET+%7C+Java+%2F+Quarkus;TypeScript+%2B+React+%2B+Next.js;Microsservi%C3%A7os+na+AWS+e+no+Google+Cloud" alt="C#/.NET, Java/Quarkus, TypeScript, React, AWS e Google Cloud" />
+<p align="center">
+  <img src="https://img.shields.io/github/followers/isaac-kapela?style=for-the-badge&label=Seguidores&color=36BCF7" alt="Seguidores" />
+  <img src="https://img.shields.io/github/stars/isaac-kapela?style=for-the-badge&label=Estrelas&color=f5c518" alt="Estrelas" />
+  <img src="https://komarev.com/ghpvc/?username=isaac-kapela&style=for-the-badge&label=Visitas&color=ff5c7c" alt="Visitas ao perfil" />
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaac-kapela-a75141250/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-111424?style=for-the-badge&logo=vercel&logoColor=white)](https://kapela.vercel.app/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kapelajoao4@gmail.com)
-
-</div>
-
-## Sobre mim
-
-Nasci em Angola, moro em Juiz de Fora e estudo **Sistemas de Informação na UFJF**. Trabalho como desenvolvedor na Open Co e sou da equipe de aerodesign **Microraptor**.
-
-## Experiência
-
-- **Back-end em C# / .NET 8:** APIs REST e GraphQL em serviços de crédito, cobrança e financeiro.
-- **Back-end em Java / Quarkus:** serviços no Google Cloud com Firestore e Pub/Sub.
-- **Mensageria e nuvem:** AWS Lambda, SQS, SNS e S3.
-- **Dados:** MongoDB, PostgreSQL e Redis.
-- **Front-end:** aplicações internas em React e TypeScript.
-
-## Tecnologias
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,java,ts,js,py,cpp,react,redux,nextjs&perline=10" alt="C#, .NET, Java, TypeScript, JavaScript, Python, C++, React, Redux, Next.js" />
-<br />
-<img src="https://skillicons.dev/icons?i=nodejs,angular,tailwind,aws,gcp,mongodb,postgres,redis,graphql,docker&perline=10" alt="Node.js, Angular, Tailwind CSS, AWS, Google Cloud, MongoDB, PostgreSQL, Redis, GraphQL, Docker" />
-<br />
-<img src="https://skillicons.dev/icons?i=terraform,githubactions,git,linux,prisma,godot&perline=10" alt="Terraform, GitHub Actions, Git, Linux, Prisma, Godot" />
-
-</div>
+Sou de Angola, moro em Juiz de Fora e trabalho como desenvolvedor na Open Co. Gosto de transformar problemas reais em sistemas.
 
 ## Projetos em destaque
 
-| Projeto | O que é | Tecnologias |
-| --- | --- | --- |
-| [**Ultimate DCC Fighting**](https://github.com/isaac-kapela/ultimate-dcc-fighting-multiplayer-udp) | Jogo de luta em rede local com protocolo próprio sobre UDP | Godot, GDScript |
-| [**MicroLeite**](https://github.com/isaac-kapela/microleite-sistema-especialista) | Sistema especialista para pecuária leiteira (Hackathon UFJF 2026) | React, Node.js |
-| [**Site da Microraptor**](https://github.com/isaac-kapela/microraptor-site) | Site da equipe, com processo seletivo | Next.js, TypeScript, Prisma |
-| [**Gestão da Microraptor**](https://github.com/isaac-kapela/microraptor-gestao) | Caixa, membros, estoque e frequência | React, Node.js |
-| [**DC-MST**](https://github.com/isaac-kapela/ufjf-grafos-dcmst) | Árvore geradora mínima com restrição de grau | C++ |
+<p align="center">
+  <a href="https://github.com/isaac-kapela/microraptor-gestao"><img src="assets/cards/gestao.svg" width="49%" alt="Gestão da Microraptor" /></a>
+  <a href="https://github.com/isaac-kapela/ultimate-dcc-fighting-multiplayer-udp"><img src="assets/cards/jogo.svg" width="49%" alt="Ultimate DCC Fighting em rede" /></a>
+  <a href="https://github.com/isaac-kapela/microleite-sistema-especialista"><img src="assets/cards/microleite.svg" width="49%" alt="MicroLeite" /></a>
+  <a href="https://github.com/isaac-kapela/microraptor-site"><img src="assets/cards/site.svg" width="49%" alt="Site da Microraptor" /></a>
+  <a href="https://github.com/isaac-kapela/ufjf-grafos-dcmst"><img src="assets/cards/grafos.svg" width="49%" alt="DC-MST" /></a>
+  <a href="https://github.com/isaac-kapela/loja-rpg-dcc210"><img src="assets/cards/rpg.svg" width="49%" alt="Loja de RPG" /></a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f1c40f,100:111424&height=110&section=footer" width="100%" alt="" />
+<p align="center">
+  <a href="https://github.com/isaac-kapela?tab=repositories"><img src="https://img.shields.io/badge/Todos_os_reposit%C3%B3rios-2f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Todos os repositórios" /></a>
+</p>
+
+## Contato
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/isaac-kapela-a75141250/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kapelajoao4@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
+  <a href="https://www.instagram.com/isaacdjk/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
+
+## Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,ts,js,py,cpp,react,nextjs,nodejs,postgres,mongodb,aws,docker,git,linux&perline=8" alt="C#, .NET, Java, TypeScript, JavaScript, Python, C++, React, Next.js, Node.js, PostgreSQL, MongoDB, AWS, Docker, Git, Linux" />
+</p>
+
+## Sequência de contribuições
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=isaac-kapela&theme=radical&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+## Estatísticas do GitHub
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=isaac-kapela&theme=radical" alt="Resumo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=isaac-kapela&theme=radical" alt="Linguagens por repositório" />
+</p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=isaac-kapela&theme=react-dark&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20nos%20%C3%BAltimos%20dias" width="100%" alt="Gráfico de contribuições" />

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="170" viewBox="0 0 420 170" role="img" aria-label="microraptor-site">
+<rect x="1" y="1" width="418" height="168" rx="10" fill="#151522" stroke="#2c2c44"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="22" y="40" font-size="18" font-weight="700" fill="#ff5c7c">microraptor-site</text>
+<text x="22" y="74" font-size="14" fill="#a9b1c6">Site da equipe de AeroDesign, com inscrição para o</text><text x="22" y="95" font-size="14" fill="#a9b1c6">processo seletivo.</text>
+<circle cx="28" cy="145" r="6" fill="#3178c6"/><text x="42" y="150" font-size="13" fill="#d5d9e6">TypeScript</text>
+</g></svg>
